@@ -9,10 +9,8 @@ Submission: Paste your terminal output of git log --oneline and your answers to 
 Part 1: Setup and Configuration
 1.Configure your identity:
 •git config --global user.name "Your Name"
-
 <img width="465" height="68" alt="image" src="https://github.com/user-attachments/assets/a3422b5c-6f31-4495-bb30-96b7dae9594f" />
 •git config --global user.email "you@example.com"
-
 <img width="458" height="69" alt="image" src="https://github.com/user-attachments/assets/bd47363b-210a-43f2-b086-a872621f6dcf" />
 2.Verify it with git config --list.
 <img width="456" height="194" alt="image" src="https://github.com/user-attachments/assets/5d3b1fee-bd0f-42a1-b4c1-89b3820a3b59" />
@@ -25,12 +23,19 @@ Part 1: Setup and Configuration
 
 Part 2: First Commits
 6.Create a file README.md with a one-line description of the repo.
+<img width="571" height="76" alt="image" src="https://github.com/user-attachments/assets/48cfbda8-b44b-4ed3-a2bd-baad2fcc2c71" />
 7.Run git status. What state is the file in?
+<img width="559" height="119" alt="image" src="https://github.com/user-attachments/assets/5636df55-834b-4a32-a164-317a6cc938c5" />
 8.Stage it with git add README.md, then run git status again.
+<img width="570" height="147" alt="image" src="https://github.com/user-attachments/assets/5927943c-77e5-4906-a125-ccba9be12c51" />
 9.Commit with the message "Add README".
+<img width="561" height="67" alt="image" src="https://github.com/user-attachments/assets/e1a8109b-edff-40b8-89fe-85f7eae8d1a6" />
 10.Create two more files, devops-notes.txt and git-notes.txt, with a few lines each.
+<img width="572" height="144" alt="image" src="https://github.com/user-attachments/assets/dc2a0a33-098e-4483-aa63-7f19f100b367" />
 11.Stage both using a single git add . and commit with the message "Add devops and git notes".
+<img width="612" height="122" alt="image" src="https://github.com/user-attachments/assets/868f8c0a-11ae-4a40-85cf-29fa28dcfadd" />
 12.Run git log and then git log --oneline. Note the difference in output.
+<img width="573" height="189" alt="image" src="https://github.com/user-attachments/assets/fca83305-1368-480a-b387-270cbbb1d320" />
 Part 3: Understanding Diffs
 13.Edit git-notes.txt and add 3 new lines. Don't stage yet.
 14.Run git diff. What do you see?
