@@ -57,11 +57,17 @@ Part 3: Understanding Diffs
 <img width="623" height="141" alt="image" src="https://github.com/user-attachments/assets/794d2f79-4bb9-43d0-9408-0f70100a0585" />
 Part 4: Undoing Changes with git restore
 22.Edit devops-notes.txt and write some wrong content, such as "This is a mistake".
+<img width="567" height="101" alt="image" src="https://github.com/user-attachments/assets/5c58adcb-4f17-4f51-a83d-e5253fb2ca67" />
 23.Run git status, then discard the change with git restore devops-notes.txt.
+<img width="578" height="172" alt="image" src="https://github.com/user-attachments/assets/2e39285e-3f23-463f-8d4c-f990b751572b" />
 24.Open the file and confirm the change is gone.
+<img width="578" height="172" alt="image" src="https://github.com/user-attachments/assets/7231f067-f59e-4bfd-b345-36b698c55ba1" />
 25.Edit README.md and stage it with git add README.md.
+<img width="564" height="183" alt="image" src="https://github.com/user-attachments/assets/580e81ab-2943-4e35-aa61-eb87a23c7bcb" />
 26.Unstage it using git restore --staged README.md. Run git status to confirm the file is modified but no longer staged.
+<img width="568" height="172" alt="image" src="https://github.com/user-attachments/assets/7a63ded7-3742-4abf-b655-490c7a05bcdc" />
 27.Discard the edit as well with git restore README.md.
+<img width="566" height="89" alt="image" src="https://github.com/user-attachments/assets/79061aea-535a-4862-b9da-a1b0e3740f7a" />
 Part 5: Undoing Commits with git reset
 28.Add a new line to README.md, then stage and commit it as "Update README".
 29.Add a new line to devops-notes.txt, then stage and commit it as "Update devops notes".
