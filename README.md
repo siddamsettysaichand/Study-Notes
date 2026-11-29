@@ -38,14 +38,23 @@ Part 2: First Commits
 <img width="573" height="189" alt="image" src="https://github.com/user-attachments/assets/fca83305-1368-480a-b387-270cbbb1d320" />
 Part 3: Understanding Diffs
 13.Edit git-notes.txt and add 3 new lines. Don't stage yet.
+<img width="563" height="155" alt="image" src="https://github.com/user-attachments/assets/e799c848-a5e4-4c77-9270-1aacc71574f6" />
 14.Run git diff. What do you see?
+<img width="585" height="143" alt="image" src="https://github.com/user-attachments/assets/9f4ebdc2-74a9-4adc-92d5-b0a6d40114e0" />
 15.Run git diff HEAD. Compare it with the previous output.
+<img width="592" height="369" alt="image" src="https://github.com/user-attachments/assets/f73b6ec0-ee9e-4896-a37c-578a02e36fe3" />
 16.Stage the file with git add git-notes.txt.
+<img width="587" height="122" alt="image" src="https://github.com/user-attachments/assets/8ee75016-2402-4e62-a2e9-bb72f4124ff8" />
 17.Run git diff. Is anything shown now? Why or why not?
+<img width="582" height="273" alt="image" src="https://github.com/user-attachments/assets/fc065dcb-2f5c-4522-bf64-d9d0a83b7320" />
 18.Run git diff --staged and git diff HEAD. What do you see?
+<img width="589" height="295" alt="image" src="https://github.com/user-attachments/assets/ff36e5c9-4948-4cce-bfea-a449f6cd4e24" />
 19.Now edit git-notes.txt again (add 1 more line) without staging it.
+<img width="569" height="154" alt="image" src="https://github.com/user-attachments/assets/de0f6b5d-c26b-469f-b45a-dbff61b85f11" />
 20.Run git diff, git diff --staged and git diff HEAD. Explain what each one shows, since this is the important step.
+<img width="634" height="470" alt="image" src="https://github.com/user-attachments/assets/4bbb3581-adf1-456a-a54d-469568b0bc3b" />
 21.Stage and commit with the message "Update git notes".
+<img width="623" height="141" alt="image" src="https://github.com/user-attachments/assets/794d2f79-4bb9-43d0-9408-0f70100a0585" />
 Part 4: Undoing Changes with git restore
 22.Edit devops-notes.txt and write some wrong content, such as "This is a mistake".
 23.Run git status, then discard the change with git restore devops-notes.txt.
