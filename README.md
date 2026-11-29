@@ -9,8 +9,10 @@ Submission: Paste your terminal output of git log --oneline and your answers to 
 Part 1: Setup and Configuration
 1.Configure your identity:
 •git config --global user.name "Your Name"
+
 <img width="465" height="68" alt="image" src="https://github.com/user-attachments/assets/a3422b5c-6f31-4495-bb30-96b7dae9594f" />
 •git config --global user.email "you@example.com"
+
 <img width="458" height="69" alt="image" src="https://github.com/user-attachments/assets/bd47363b-210a-43f2-b086-a872621f6dcf" />
 2.Verify it with git config --list.
 <img width="456" height="194" alt="image" src="https://github.com/user-attachments/assets/5d3b1fee-bd0f-42a1-b4c1-89b3820a3b59" />
