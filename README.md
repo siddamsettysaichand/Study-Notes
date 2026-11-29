@@ -155,7 +155,11 @@ Branch information – Current branch and whether it is ahead or behind its upst
 
 Bonus Challenge
 •Create a file called secret.txt, commit it by mistake, and then remove that commit completely using git reset --hard.
+<img width="604" height="129" alt="image" src="https://github.com/user-attachments/assets/72daaaac-be82-4198-99a1-722af9cfa6cb" />
+
 •Make 5 commits with meaningful messages and show them with git log --oneline.
+<img width="626" height="437" alt="image" src="https://github.com/user-attachments/assets/49a8d644-12c5-4344-83ca-bf65dd4fc85a" />
+
 Grading Suggestion
 •Parts 1 and 2: 20%
 •Part 3: 25%
