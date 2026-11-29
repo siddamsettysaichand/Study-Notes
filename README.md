@@ -15,9 +15,12 @@ Part 1: Setup and Configuration
 2.Verify it with git config --list.
 <img width="456" height="194" alt="image" src="https://github.com/user-attachments/assets/5d3b1fee-bd0f-42a1-b4c1-89b3820a3b59" />
 3.Create a folder named my-notes and move into it.
-
+<img width="515" height="91" alt="image" src="https://github.com/user-attachments/assets/9cd17422-b4c0-4921-8ead-73cdcd667664" />
 4.Initialize a repository with git init.
+<img width="596" height="46" alt="image" src="https://github.com/user-attachments/assets/e2dced17-35d1-40b9-8e5a-1d63d9429592" />
 5.Run git status and note what it says.
+<img width="569" height="75" alt="image" src="https://github.com/user-attachments/assets/8b5d29f3-b8e9-49cc-b3fa-f843e9d0a7d8" />
+
 Part 2: First Commits
 6.Create a file README.md with a one-line description of the repo.
 7.Run git status. What state is the file in?
