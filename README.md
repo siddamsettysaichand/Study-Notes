@@ -70,20 +70,89 @@ Part 4: Undoing Changes with git restore
 <img width="566" height="89" alt="image" src="https://github.com/user-attachments/assets/79061aea-535a-4862-b9da-a1b0e3740f7a" />
 Part 5: Undoing Commits with git reset
 28.Add a new line to README.md, then stage and commit it as "Update README".
+<img width="566" height="264" alt="image" src="https://github.com/user-attachments/assets/dd524309-9938-49b3-bc4a-376141df89d9" />
 29.Add a new line to devops-notes.txt, then stage and commit it as "Update devops notes".
+<img width="567" height="329" alt="image" src="https://github.com/user-attachments/assets/6540dbe1-a5c8-449a-9191-287473d0065f" />
 30.Add one more line to devops-notes.txt, then stage and commit it as "Update devops notes again".
+<img width="568" height="301" alt="image" src="https://github.com/user-attachments/assets/5edc9d64-ef5d-47ca-bc2a-0057ade96049" />
 31.Run git log --oneline. You should see 3 new commits.
+<img width="559" height="90" alt="image" src="https://github.com/user-attachments/assets/e7fb2009-97e9-4632-a39e-763380d0e2bb" />
 32.Soft reset: run git reset --soft HEAD~1. Check git status and git log --oneline. Where did the last change to devops-notes.txt go?
+<img width="591" height="215" alt="image" src="https://github.com/user-attachments/assets/646efe5f-2177-4c8a-9080-e502c6875c5f" /> "Your last change to devops-notes.txt is not lost. It is still present in the staging area (index)."
 33.Commit it again as "Redo devops notes update".
+<img width="569" height="59" alt="image" src="https://github.com/user-attachments/assets/fcce3519-599f-424e-a4f7-dd31c5c12b06" />
 34.Mixed reset: run git reset HEAD~1. Check git status. Where is the change to devops-notes.txt now?
+<img width="573" height="155" alt="image" src="https://github.com/user-attachments/assets/69855c3e-0462-4b61-9a95-77be0fde0639" /> "Your change to devops-notes.txt is now in the Working Directory (unstaged area). It has not been deleted."
 35.Stage and commit it again.
+<img width="571" height="141" alt="image" src="https://github.com/user-attachments/assets/4e98603d-a49a-4789-881e-d76e94ed16d4" />
 36.Hard reset: run git reset --hard HEAD~1. Check git status, git log --oneline, and open devops-notes.txt to see whether the last line you added is still there.
+<img width="571" height="257" alt="image" src="https://github.com/user-attachments/assets/c5dc698d-c522-48d3-85a8-bb58fecef3ff" />
 Questions to Answer
 1.What is the difference between the working directory, the staging area, and the repository?
+Working Directory
+The working directory is where you create, edit, and delete files. 
+mkdir my-notes
+cd my-notes
+git init
+Staging Area (Index)
+The staging area is where you prepare changes before committing them.
+git add devops-notes.txt
+Local Repository
+The local repository stores your committed changes and Git history.
+git commit -m "Added devops notes"
+
 2.What is the difference between git diff, git diff --staged, and git diff HEAD?
+git diff 
+Compares Working Directory with Staging Area.
+Displays modifications that you haven't added using git add.
+Does not show staged change
+git diff --staged
+Compares Staging Area with the latest commit (HEAD).
+Displays changes after executing git add.
+Does not show unstaged changes.
+git diff HEAD
+Shows all tracked changes since the latest commit.
+- Compares Working Directory with the latest commit.
+- Includes staged changes.
+- Includes unstaged changes.
+- Does not display untracked files.
+
 3.What is the difference between git restore <file> and git restore --staged <file>?
+git restore <file>
+Discards unstaged changes from the working directory.
+- Restores the file content from the staging area by default.
+- Removes modifications that you haven't staged.
+- Does not affect staged changes.
+  git restore --staged <file>
+  Purpose: Removes changes from the staging area without deleting your actual modifications.
+- Unstages the file.
+- Keeps modifications in the working directory.
+- By default, restores the staging version from HEAD.
 4.Explain the difference between git reset --soft, --mixed and --hard. Which one is dangerous, and why?
+  git reset --soft
+  Moves HEAD back by one commit.
+Changes remain in the staging area.
+Working directory changes are preserved.
+Nothing is lost from your file contents.
+git reset --mixed
+Moves HEAD back by one commit.
+Changes are removed from the staging area.
+Changes remain in the working directory as unstaged modifications.
+File contents are preserved.
+git reset --hard
+Moves HEAD back by one commit.
+Resets the staging area.
+Resets the working directory.
+Discards tracked-file changes that are not preserved elsewhere
+  
 5.Why do we run git status so often?
+We run git status frequently because it tells us the current state of our Git repository and helps us understand what changes are happening before executing the next Git command.
+Untracked files – New files Git is not tracking.
+Modified files – Existing files that have been changed.
+Staged files – Files ready to be committed.
+Unstaged changes – Modified files not yet added using git add.
+Branch information – Current branch and whether it is ahead or behind its upstream branch.
+
 Bonus Challenge
 •Create a file called secret.txt, commit it by mistake, and then remove that commit completely using git reset --hard.
 •Make 5 commits with meaningful messages and show them with git log --oneline.
